@@ -29,6 +29,15 @@
   filter: url(#ink-wobble);
   pointer-events: none;
 }
+.ink-divider {
+  height: 2px;
+  border: 0;
+  background-color: #b3b1b4;
+}
+main .ink-divider {
+  height: 1px;
+}
+.ink-divider,
 .ink-wobble {
   filter: url(#ink-wobble);
 }
