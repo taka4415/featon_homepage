@@ -23,16 +23,6 @@
     });
   }
 
-  const revealBtn = document.getElementById('reveal-answer-btn');
-  const riddleAnswer = document.getElementById('riddle-answer');
-  if (revealBtn && riddleAnswer) {
-    revealBtn.addEventListener('click', () => {
-      revealBtn.classList.add('hidden');
-      riddleAnswer.classList.remove('hidden');
-      riddleAnswer.focus({ preventScroll: true });
-    });
-  }
-
   const canvas = document.getElementById('paint-canvas');
   const paletteBtns = Array.from(document.querySelectorAll('[data-paint-color]'));
   const clearBtn = document.getElementById('clear-paint-btn');
